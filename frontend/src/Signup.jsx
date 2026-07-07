@@ -12,7 +12,7 @@ export default function Signup({ onSwitch }) {
   // Called when user clicks "Sign Up"
   const handleSignup = async () => {
     // Send POST request to our Express backend
-    const response = await axios.post("http://localhost:5000/signup", {
+    const response = await axios.post("https://auth-131s.onrender.com/signup", {
       name,
       email,
       password,

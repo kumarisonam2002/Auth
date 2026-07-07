@@ -11,7 +11,7 @@ export default function Login({ onSwitch }) {
   // Called when user clicks "Login"
   const handleLogin = async () => {
     // Send POST request to our Express backend
-    const response = await axios.post("http://localhost:5000/login", {
+    const response = await axios.post("https://auth-131s.onrender.com/login", {
       email,
       password,
     });
